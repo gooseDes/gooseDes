@@ -1,13 +1,13 @@
 {
- "key": "a273e6b1",
- "stars": 14,
- "contributions": 955,
+ "key": "f77b276a",
+ "stars": 15,
+ "contributions": 956,
  "repos": 16,
  "followers": 1,
  "languages": [
   [
    "TypeScript",
-   669264
+   666973
   ],
   [
    "JavaScript",
@@ -15,15 +15,15 @@
   ],
   [
    "Dart",
-   214538
+   214826
+  ],
+  [
+   "Rust",
+   119948
   ],
   [
    "CSS",
    68536
-  ],
-  [
-   "Rust",
-   66344
   ],
   [
    "HTML",
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 19
  },
  "pins": [
@@ -153,7 +157,7 @@
    "url": "https://github.com/gooseDes/min",
    "text": "",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Dart",
    "topics": []
   },
@@ -205,21 +209,21 @@
    ]
   },
   {
+   "name": "min",
+   "url": "https://github.com/gooseDes/min",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "Dart",
+   "topics": []
+  },
+  {
    "name": "min-mobile",
    "url": "https://github.com/gooseDes/min-mobile",
    "text": "",
    "fork": false,
    "stars": 3,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "min",
-   "url": "https://github.com/gooseDes/min",
-   "text": "",
-   "fork": false,
-   "stars": 2,
-   "language": "Dart",
    "topics": []
   },
   {
